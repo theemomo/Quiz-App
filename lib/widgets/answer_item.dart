@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_basics/models/answer_itme_model.dart';
+import '/models/answer_itme_model.dart';
 
 class AnswerItem extends StatelessWidget {
     final AnswerItmeModel answerMap;

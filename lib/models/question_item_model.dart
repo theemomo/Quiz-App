@@ -1,4 +1,4 @@
-import 'package:flutter_basics/models/answer_itme_model.dart';
+import 'answer_itme_model.dart';
 import 'package:flutter/material.dart';
 
 class QuestionItemModel {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_basics/models/question_item_model.dart';
-import 'package:flutter_basics/widgets/answer_item.dart';
+import '../models/question_item_model.dart';
+import '../widgets/answer_item.dart';
 
 class HomePage extends StatefulWidget {
     const HomePage({super.key});
